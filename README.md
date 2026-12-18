@@ -100,6 +100,10 @@ I learned to preprocess textual data, build feature extraction models, and imple
    cd semantic-search-lsi-labse
    ```
    
+## Kaggle Notebook
+
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/semantic-search-lsi-vs-labse - the TF-IDF + LSI index and the LaBSE comparison, scored on a plot-to-title retrieval benchmark, run end to end on Kaggle.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
