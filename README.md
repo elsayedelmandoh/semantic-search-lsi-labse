@@ -1,7 +1,5 @@
 # Semantic Search in Movie Plots using NLP
 
-Weights & Biases: [semantic-search-lsi-vs-labse](https://forge.coreweave.com/wandb/elsayedelmandoh7/semantic-search-lsi-vs-labse) - the logged run.
-
 ## Table of Contents
 
 1. [Introduction](#introduction)
@@ -13,8 +11,9 @@ Weights & Biases: [semantic-search-lsi-vs-labse](https://forge.coreweave.com/wan
 7. [External Resources](#external-resources)
 8. [Reflection Questions](#reflection-questions)
 9. [Setup and Usage](#setup-and-usage)
-10. [Contributing](#contributing)
-11. [Author](#author)
+10. [Kaggle Notebook](#kaggle-notebook)
+11. [Contributing](#contributing)
+12. [Author](#author)
 
 
 ## Introduction
@@ -105,6 +104,8 @@ I learned to preprocess textual data, build feature extraction models, and imple
 ## Kaggle Notebook
 
 Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/semantic-search-lsi-vs-labse - the TF-IDF + LSI index and the LaBSE comparison, scored on a plot-to-title retrieval benchmark, run end to end on Kaggle.
+
+Weights & Biases: [semantic-search-lsi-vs-labse](https://forge.coreweave.com/wandb/elsayedelmandoh7/semantic-search-lsi-vs-labse) - the logged run.
 
 ## Contributing
 
