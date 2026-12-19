@@ -1,5 +1,7 @@
 # Semantic Search in Movie Plots using NLP
 
+Weights & Biases: [semantic-search-lsi-vs-labse](https://forge.coreweave.com/wandb/elsayedelmandoh7/semantic-search-lsi-vs-labse) - the logged run.
+
 ## Table of Contents
 
 1. [Introduction](#introduction)
